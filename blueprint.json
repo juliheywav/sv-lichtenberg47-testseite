@@ -1,0 +1,33 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "landingPage": "/",
+  "preferredVersions": {
+    "php": "8.2",
+    "wp": "latest"
+  },
+  "login": false,
+  "steps": [
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/juliheywav/sv-lichtenberg47-testseite/main/theme.zip"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "setSiteOptions",
+      "options": {
+        "blogname": "SV Lichtenberg 47 – Testseite",
+        "permalink_structure": "/%postname%/",
+        "blog_public": "0"
+      }
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php require '/wordpress/wp-load.php'; require_once ABSPATH.'wp-admin/includes/admin.php'; wp_set_current_user(1); l47_setup_structure(false); l47_setup_demo(); flush_rewrite_rules(false);"
+    }
+  ]
+}
