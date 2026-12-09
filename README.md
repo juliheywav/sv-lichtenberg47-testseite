@@ -1,6 +1,6 @@
 # SV Lichtenberg 47 – Testseite
 
-Vorschau der neuen Vereinswebsite (Design „Flutlicht“, Theme-Version 2.2.2).
+Vorschau der neuen Vereinswebsite (Design „Flutlicht“, Theme-Version 2.2.3).
 
 **Testseite öffnen:**
 https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/juliheywav/sv-lichtenberg47-testseite/main/blueprint.json
